@@ -1,29 +1,37 @@
-# built application files
-*.ap_
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
 
-# files for the dex VM
-*.dex
+# Generated files
+input_test/
+*.tmp
 
-# Java class files
-*.class
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
 
-# AppScan Source
-*.paf
-*.ppf
-
-# generated files
-bin/
-gen/
-
-# Local configuration file (sdk path, etc)
-local.properties
-
-# Eclipse project files
-/.metadata
-/appcompat_v7
-/appcompat_v7_2
-/appcompat_v7_3
-/appcompat_v7_4
-/eclipse-project/.metadata/.plugins/org.eclipse.core.resources/.history
-/eclipse-project/.metadata
-/eclipse-project/.recommenders
+# OS
+.DS_Store
+Thumbs.db
